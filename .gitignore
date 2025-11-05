@@ -1,0 +1,15 @@
+*~
+dist/
+node_modules/
+package-lock.json
+*.js
+*#*
+*example*
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pdf
